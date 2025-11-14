@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|solutionrelative:apiencouches\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\seed\\articleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\seed\\articleseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\seed\\iseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\seed\\iseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\dataaccess\\articledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\dataaccess\\articledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\entity\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\entity\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.service\\service\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|solutionrelative:apiencouches.service\\service\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches\\controllers\\user\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|solutionrelative:apiencouches\\controllers\\user\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.service\\iservice\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|solutionrelative:apiencouches.service\\iservice\\iarticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.service\\datatransferobject\\getarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|solutionrelative:apiencouches.service\\datatransferobject\\getarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\migrations\\20251110111256_addtitlearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\migrations\\20251110111256_addtitlearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\idataaccess\\iarticledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\idataaccess\\iarticledataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\apiencouches.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\apiencouches.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.service\\datatransferobject\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9734EC53-11D4-4911-A6F6-0BCDD85FFD2C}|ApiEnCouches.Service\\ApiEnCouches.Service.csproj|solutionrelative:apiencouches.service\\datatransferobject\\createarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches.dataaccess\\migrations\\20251109123349_initialisation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75FCF878-2F19-47AC-A703-3A6BB54270D9}|ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj|solutionrelative:apiencouches.dataaccess\\migrations\\20251109123349_initialisation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|solutionrelative:apiencouches\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|c:\\users\\mamin\\downloads\\apiencouches\\apiencouches\\apiencouches\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2773C664-F72C-4B61-9233-D1BA486EA9E2}|ApiEnCouches\\ApiEnCouches.csproj|solutionrelative:apiencouches\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Seed\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Seed\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Seed\\DbSeeder.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Seed\\DbSeeder.cs",
+              "ViewState": "AgIAAAIAAABgzMzMzMw3wA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T12:44:51.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArticleSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Seed\\ArticleSeeder.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Seed\\ArticleSeeder.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Seed\\ArticleSeeder.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Seed\\ArticleSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T12:44:44.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISeeder.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Seed\\ISeeder.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Seed\\ISeeder.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Seed\\ISeeder.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Seed\\ISeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T12:44:37.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticleDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\DataAccess\\ArticleDataAccess.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\DataAccess\\ArticleDataAccess.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\DataAccess\\ArticleDataAccess.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\DataAccess\\ArticleDataAccess.cs",
+              "ViewState": "AgIAAAkAAAAANDMzMzMLwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:33:59.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Entity\\Article.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Entity\\Article.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Entity\\Article.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Entity\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:32:19.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\Program.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches\\Program.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\Program.cs",
+              "RelativeToolTip": "ApiEnCouches\\Program.cs",
+              "ViewState": "AgIAAB8AAADAZmZmZmYkwCoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:34:07.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\Service\\ArticleService.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.Service\\Service\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\Service\\ArticleService.cs",
+              "RelativeToolTip": "ApiEnCouches.Service\\Service\\ArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:38:07.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\Controllers\\User\\ArticleController.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches\\Controllers\\User\\ArticleController.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\Controllers\\User\\ArticleController.cs",
+              "RelativeToolTip": "ApiEnCouches\\Controllers\\User\\ArticleController.cs",
+              "ViewState": "AgIAAAkAAAAgmZmZmZkhwBQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:34:06.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetArticleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\DataTransferObject\\GetArticleDTO.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.Service\\DataTransferObject\\GetArticleDTO.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\DataTransferObject\\GetArticleDTO.cs",
+              "RelativeToolTip": "ApiEnCouches.Service\\DataTransferObject\\GetArticleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:05:20.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\IService\\IArticleService.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.Service\\IService\\IArticleService.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\IService\\IArticleService.cs",
+              "RelativeToolTip": "ApiEnCouches.Service\\IService\\IArticleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:38:04.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApiEnCouches.DataAccess.csproj",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\ApiEnCouches.DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T11:09:31.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251110111256_AddTitleArticle.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Migrations\\20251110111256_AddTitleArticle.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Migrations\\20251110111256_AddTitleArticle.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Migrations\\20251110111256_AddTitleArticle.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Migrations\\20251110111256_AddTitleArticle.cs",
+              "ViewState": "AgIAAAAAAACgn5mZmZnpvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:12:57.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\AppDbContext.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAACA//////8PwA8AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:32:31.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IArticleDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\IDataAccess\\IArticleDataAccess.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\IDataAccess\\IArticleDataAccess.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\IDataAccess\\IArticleDataAccess.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\IDataAccess\\IArticleDataAccess.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAlwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:09:45.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateArticleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\DataTransferObject\\CreateArticleDTO.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.Service\\DataTransferObject\\CreateArticleDTO.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.Service\\DataTransferObject\\CreateArticleDTO.cs",
+              "RelativeToolTip": "ApiEnCouches.Service\\DataTransferObject\\CreateArticleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:38:02.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiEnCouches\\appsettings.json",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\appsettings.json",
+              "RelativeToolTip": "ApiEnCouches\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T12:34:32.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiEnCouches\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiEnCouches\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T12:36:33.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:37:58.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20251109123349_Initialisation.cs",
+              "DocumentMoniker": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Migrations\\20251109123349_Initialisation.cs",
+              "RelativeDocumentMoniker": "ApiEnCouches.DataAccess\\Migrations\\20251109123349_Initialisation.cs",
+              "ToolTip": "C:\\Users\\mamin\\Downloads\\ApiEnCouches\\ApiEnCouches\\ApiEnCouches.DataAccess\\Migrations\\20251109123349_Initialisation.cs",
+              "RelativeToolTip": "ApiEnCouches.DataAccess\\Migrations\\20251109123349_Initialisation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:33:50.094Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
